@@ -9,6 +9,8 @@
 ![Type](https://img.shields.io/badge/type-single--file%20HTML-orange)
 ![Privacy](https://img.shields.io/badge/data-100%25%20local-brightgreen)
 
+> ⚠️ **数据与决策边界**：页面自动刷新不代表交易所级实时行情。报价、基本面、新闻和日历的时效与完整性取决于数据源套餐、交易所授权、市场时段及接口状态，可能出现延迟、缺失或修订；交易前请通过持牌券商或交易所渠道复核。本项目及 AI 输出仅用于信息整理与学习，不构成投资建议、买卖邀约或收益保证。
+
 ---
 
 ## 目录
